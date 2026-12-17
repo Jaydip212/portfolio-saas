@@ -1,0 +1,119 @@
+{
+  "data": [
+    {
+      "id": "R_kgDOOT8I7g",
+      "name": "DSA-Bible",
+      "createdAt": "2025-04-04T12:28:43Z",
+      "url": "https://github.com/akhilub/DSA-Bible",
+      "description": "Comprehensive guide for scholars to practice DSA, Optimization, problems to enhance their programming skills for coding interviews in a structured way.",
+      "isFork": false,
+      "languages": []
+    },
+    {
+      "id": "R_kgDOPpvvew",
+      "name": "voice-enabled-ai-assistant",
+      "createdAt": "2025-09-04T11:44:13Z",
+      "url": "https://github.com/akhilub/voice-enabled-ai-assistant",
+      "description": null,
+      "isFork": false,
+      "languages": [
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOL2cypg",
+      "name": "CropCareAI",
+      "createdAt": "2024-05-03T00:58:41Z",
+      "url": "https://github.com/akhilub/CropCareAI",
+      "description": "CropCareAI is a web application that uses artificial intelligence to identify and diagnose plant diseases. It's designed to help plant enthusiasts, farmers, and researchers by providing quick and accurate disease detection through image analysis.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        },
+        {
+          "name": "Dockerfile",
+          "iconifyClass": "simple-icons:docker"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDONl4lXA",
+      "name": "music-analytics-dashboard",
+      "createdAt": "2025-01-04T18:00:02Z",
+      "url": "https://github.com/akhilub/music-analytics-dashboard",
+      "description": "A modern analytics dashboard for the Streamify music streaming service, built with Next.js 15 and React 19.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOLjIeeQ",
+      "name": "PathFinderPlus",
+      "createdAt": "2024-03-20T16:39:36Z",
+      "url": "https://github.com/akhilub/PathFinderPlus",
+      "description": "A web app for discovering points of interest along your route.  Plan journeys, find nearby amenities, and optimize trips with multiple stops.  Make every journey more exciting and efficient!",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOJ3IZJQ",
+      "name": "portfolio-saas",
+      "createdAt": "2023-07-03T16:44:55Z",
+      "url": "https://github.com/akhilub/portfolio-saas",
+      "description": "🔥 Presenting the Comprehensive Customizable Template for Full Stack Developer Portfolios, designed to exhibit your projects and offer thorough insights into your identity as a Software Developer 🔥 ",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Dockerfile",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "logos-css-3"
+        }
+      ]
+    }
+  ]
+}
